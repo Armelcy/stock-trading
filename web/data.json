@@ -314,11 +314,11 @@
     }
   ],
   "portfolio": {
-    "starting_balance": 630.0,
-    "current_balance": 325.83,
+    "starting_balance": 1130.0,
+    "current_balance": 827.58,
     "committed": 283.44,
-    "available": 31.48,
-    "hwm": 337.67,
+    "available": 531.48,
+    "hwm": 837.67,
     "ultimate_goal": 10000,
     "phase": 1,
     "phases": [
@@ -416,6 +416,12 @@
         "label": "Oct 16",
         "balance": 315.38,
         "note": "v4 launch: MA 0.1527sh@$618.76, V 0.2352sh@$401.71, PFE 3.2082sh@$29.45. Committed $283.44, cash $31.48."
+      },
+      {
+        "week": null,
+        "label": "Nov 29",
+        "balance": 827.58,
+        "note": "Deposit +$500 (recorded by Claude; starting_balance and hwm raised by 500, not P&L). Sizing now 5 x 20%."
       }
     ]
   },
