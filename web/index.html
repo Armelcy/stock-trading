@@ -282,7 +282,7 @@
   </div>
   <div class="oil-badge" id="oil-badge">
     <div class="dot"></div>
-    <span id="oil-text">Oil</span>
+    <span id="oil-text">Slots</span>
   </div>
 </div>
 
@@ -369,8 +369,11 @@
     // Oil badge
     const oilBadge = document.getElementById('oil-badge');
     const oilText = document.getElementById('oil-text');
-    oilText.textContent = 'WTI $' + data.oil_price;
-    if (data.oil_status !== 'ok') oilBadge.classList.add('warn');
+    // v4 has no oil gate: the header badge shows position slots instead
+    const held = (data.positions || []).filter(x => x.status === 'open').length;
+    const slots = data.strategy?.max_positions || 5;
+    oilText.textContent = held + '/' + slots + ' slots held';
+    oilBadge.classList.toggle('warn', !!data.circuit_breaker?.active);
 
     renderBriefing();
     renderOpportunities();
@@ -749,6 +752,8 @@
       <div class="card">
         <div style="font-size:12px;color:var(--muted);margin-bottom:4px">Total Portfolio Value</div>
         <div style="font-size:42px;font-weight:800;letter-spacing:-2px;line-height:1">${'$' + totalValue.toFixed(2)}</div>
+        <div style="font-size:13px;color:var(--muted);margin-top:6px">Deposited ${fmt(p.starting_balance)} ·
+          Net <span class="${totalValue - p.starting_balance >= 0 ? 'green' : 'red'}">${totalValue - p.starting_balance >= 0 ? '+' : '−'}${fmt(Math.abs(totalValue - p.starting_balance))}</span> vs deposits</div>
         <div style="font-size:13px;color:var(--green);margin-top:4px;font-weight:600">Ultimate Goal: $${p.ultimate_goal.toLocaleString()}</div>
 
         <div style="margin-top:14px">
