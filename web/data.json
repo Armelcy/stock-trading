@@ -568,9 +568,21 @@
     {
       "timestamp": "2026-11-27T20:44:25Z",
       "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-11-30T20:45:44Z",
+      "message": "⚠️ Morning executor did not run today (last_run: 2026-11-27, today: 2026-11-30). Verify pipeline."
+    },
+    {
+      "timestamp": "2026-11-30T20:45:44Z",
+      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-11-30T20:45:44Z",
+      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
     }
   ],
-  "backstop_last_run": "2026-11-27T20:44:25Z",
+  "backstop_last_run": "2026-11-30T20:45:44Z",
   "paper_options": {
     "note": "PAPER ONLY - pretend trades, never placed. Executor must ignore.",
     "started": "2026-11-27",
