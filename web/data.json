@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-28T10:16:14",
-  "last_run": "2026-11-27T14:46:35Z",
-  "last_run_summary": "Black Friday short session. 3/3 held d28. MA $659.97/trail$571.78 live=$661.31. V $424.39/trail$371.08 live=$426.12. PFE $28.46/trail$26.17 live=$28.49, GTC@$24.63 OK. No exits. Action=HOLD.",
+  "last_updated": "2026-11-30T14:47:00",
+  "last_run": "2026-11-30T14:47:00Z",
+  "last_run_summary": "3/3 held d29. MA $666.96/trail$571.78 live=$661.06. V $429.56/trail$371.08 live=$428.25. PFE $28.52/trail$26.17 GTC@$24.63 OK live=$28.49. No exits. Action=HOLD.",
   "oil_price": 83.08,
   "oil_status": "warn",
   "briefing": {
@@ -130,18 +130,18 @@
       "entry_date": "2026-10-16",
       "peak_close": 672.68,
       "trail": 571.78,
-      "days_held": 28,
-      "last_close": 659.97,
+      "days_held": 29,
+      "last_close": 666.96,
       "status": "open",
       "order_id": "6ad22ad4-6cd0-40f6-a5bd-2f874ea1196e",
       "strategy": "shares_momentum_v4",
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.152692 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 666.96,
-      "current_value": 101.84,
-      "pnl": 7.36,
-      "pnl_pct": 7.8
+      "last_price": 661.06,
+      "current_value": 100.94,
+      "pnl": 6.46,
+      "pnl_pct": 6.8
     },
     {
       "ticker": "V",
@@ -151,18 +151,18 @@
       "entry_date": "2026-10-16",
       "peak_close": 436.57,
       "trail": 371.08,
-      "days_held": 28,
-      "last_close": 424.39,
+      "days_held": 29,
+      "last_close": 429.56,
       "status": "open",
       "order_id": "6ad22ad6-4782-40fd-8beb-b8271f0580c5",
       "strategy": "shares_momentum_v4",
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.235618 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 429.56,
-      "current_value": 101.21,
-      "pnl": 6.73,
-      "pnl_pct": 7.1
+      "last_price": 428.25,
+      "current_value": 100.90,
+      "pnl": 6.42,
+      "pnl_pct": 6.8
     },
     {
       "ticker": "PFE",
@@ -172,18 +172,18 @@
       "entry_date": "2026-10-16",
       "peak_close": 30.79,
       "trail": 26.17,
-      "days_held": 28,
-      "last_close": 28.46,
+      "days_held": 29,
+      "last_close": 28.52,
       "status": "open",
       "order_id": "6ad22ad7-12ed-4d23-a251-22f28c34d1ce",
       "strategy": "shares_momentum_v4",
       "stop_order_id": "6aec970d-51f8-4034-9007-0ba369ef5f7f",
       "stop_price": 24.63,
       "note": "Disaster stop placed for 3 whole shares; 0.255493 fractional remainder unprotected. Qty updated 3.20816\u21923.255493 to match RH.",
-      "last_price": 28.52,
-      "current_value": 92.85,
-      "pnl": -1.63,
-      "pnl_pct": -1.7
+      "last_price": 28.49,
+      "current_value": 92.75,
+      "pnl": -1.73,
+      "pnl_pct": -1.8
     }
   ],
   "trade_history": [
@@ -315,7 +315,7 @@
   ],
   "portfolio": {
     "starting_balance": 1130.0,
-    "current_balance": 827.58,
+    "current_balance": 826.02,
     "committed": 283.44,
     "available": 531.48,
     "hwm": 837.67,
@@ -482,22 +482,6 @@
   },
   "alerts": [
     {
-      "timestamp": "2026-11-20T14:46:00Z",
-      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-11-20T14:46:00Z",
-      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-11-20T20:45:33Z",
-      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-11-20T20:45:33Z",
-      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
       "timestamp": "2026-11-23T14:46:00Z",
       "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
     },
@@ -567,6 +551,14 @@
     },
     {
       "timestamp": "2026-11-27T20:44:25Z",
+      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-11-30T14:47:00Z",
+      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-11-30T14:47:00Z",
       "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
     }
   ],
