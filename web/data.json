@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-28T10:16:14",
+  "last_updated": "2026-12-01T10:10:06",
   "last_run": "2026-11-27T14:46:35Z",
   "last_run_summary": "Black Friday short session. 3/3 held d28. MA $659.97/trail$571.78 live=$661.31. V $424.39/trail$371.08 live=$426.12. PFE $28.46/trail$26.17 live=$28.49, GTC@$24.63 OK. No exits. Action=HOLD.",
-  "oil_price": 83.08,
+  "oil_price": 83.43,
   "oil_status": "warn",
   "briefing": {
-    "date": "Nov 27",
-    "signal_date": "2026-11-27",
+    "date": "Nov 30",
+    "signal_date": "2026-11-30",
     "headline": "Market downtrend -- no entries.",
     "body": "SPY closed below its 20-day MA. Open positions keep their trailing stops.",
     "action": "HOLD",
@@ -23,10 +23,10 @@
       "status": "watching",
       "day_trade_plan": "Not viable at current budget ($132). Revisit when capital > $300.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-11-28 10:16",
-      "current_price": 429.56,
-      "price_change_pct": 1.22,
-      "vol_ratio_today": 0.55
+      "last_checked": "2026-12-01 10:10",
+      "current_price": 428.75,
+      "price_change_pct": -0.19,
+      "vol_ratio_today": 1.76
     },
     {
       "ticker": "AAPL",
@@ -38,10 +38,10 @@
       "status": "watching",
       "day_trade_plan": "Not viable at current budget ($132). Revisit when capital > $300. Target $315C or $320C for Jul 17 expiry.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-11-28 10:16",
-      "current_price": 358.54,
-      "price_change_pct": 0.83,
-      "vol_ratio_today": 0.44
+      "last_checked": "2026-12-01 10:10",
+      "current_price": 354.0,
+      "price_change_pct": -1.27,
+      "vol_ratio_today": 1.3
     },
     {
       "ticker": "RTX",
@@ -53,10 +53,10 @@
       "status": "watching",
       "day_trade_plan": "Not viable at current budget. Earnings Jul 23 means Jul 17 expiry only. Need $400 to trade 1 contract properly.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-11-28 10:16",
-      "current_price": 198.48,
-      "price_change_pct": 1.17,
-      "vol_ratio_today": 0.39
+      "last_checked": "2026-12-01 10:10",
+      "current_price": 199.02,
+      "price_change_pct": 0.27,
+      "vol_ratio_today": 1.17
     },
     {
       "ticker": "GE",
@@ -68,10 +68,10 @@
       "status": "watching",
       "day_trade_plan": "BLACKOUT until Jul 17 (earnings Jul 16). Reassess after.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-11-28 10:16",
-      "current_price": 323.94,
-      "price_change_pct": 2.2,
-      "vol_ratio_today": 0.39
+      "last_checked": "2026-12-01 10:10",
+      "current_price": 331.7,
+      "price_change_pct": 2.4,
+      "vol_ratio_today": 1.15
     }
   ],
   "opportunities": [],
@@ -138,10 +138,10 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.152692 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 666.96,
-      "current_value": 101.84,
-      "pnl": 7.36,
-      "pnl_pct": 7.8
+      "last_price": 663.77,
+      "current_value": 101.35,
+      "pnl": 6.87,
+      "pnl_pct": 7.3
     },
     {
       "ticker": "V",
@@ -159,10 +159,10 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.235618 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 429.56,
-      "current_value": 101.21,
-      "pnl": 6.73,
-      "pnl_pct": 7.1
+      "last_price": 428.75,
+      "current_value": 101.02,
+      "pnl": 6.54,
+      "pnl_pct": 6.9
     },
     {
       "ticker": "PFE",
@@ -180,10 +180,10 @@
       "stop_order_id": "6aec970d-51f8-4034-9007-0ba369ef5f7f",
       "stop_price": 24.63,
       "note": "Disaster stop placed for 3 whole shares; 0.255493 fractional remainder unprotected. Qty updated 3.20816\u21923.255493 to match RH.",
-      "last_price": 28.52,
-      "current_value": 92.85,
-      "pnl": -1.63,
-      "pnl_pct": -1.7
+      "last_price": 28.59,
+      "current_value": 93.07,
+      "pnl": -1.41,
+      "pnl_pct": -1.5
     }
   ],
   "trade_history": [
@@ -462,7 +462,7 @@
         "total_pnl": -115.0
       }
     },
-    "last_computed": "2026-11-28T10:16:14"
+    "last_computed": "2026-12-01T10:10:06"
   },
   "circuit_breaker": {
     "active": false,
@@ -571,7 +571,7 @@
     },
     {
       "timestamp": "2026-11-30T20:45:44Z",
-      "message": "⚠️ Morning executor did not run today (last_run: 2026-11-27, today: 2026-11-30). Verify pipeline."
+      "message": "\u26a0\ufe0f Morning executor did not run today (last_run: 2026-11-27, today: 2026-11-30). Verify pipeline."
     },
     {
       "timestamp": "2026-11-30T20:45:44Z",
@@ -588,7 +588,7 @@
     "started": "2026-11-27",
     "open": null,
     "closed": [],
-    "last_entry_signal": "2026-11-27",
+    "last_entry_signal": "2026-11-30",
     "summary": {
       "trades": 0,
       "wins": 0,
