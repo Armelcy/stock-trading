@@ -46,6 +46,7 @@ jobs:
         run: python update_dashboard.py
 
       - name: Sync picks to Supabase
+        id: sync
         continue-on-error: true
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_EZRA_URL }}
@@ -65,4 +66,12 @@ jobs:
             sleep 20
           done
           echo "::error::push failed after 3 attempts (data.json conflict with executor?)"
+          exit 1
+
+      # The sync step stays non-blocking so data.json is still committed for the executor,
+      # but a failed sync (e.g. expired Supabase key) now turns the run red instead of green.
+      - name: Fail run if Supabase sync failed
+        if: steps.sync.outcome == 'failure'
+        run: |
+          echo "::error::sync_supabase.py failed (check SUPABASE_EZRA_SERVICE_KEY)"
           exit 1
