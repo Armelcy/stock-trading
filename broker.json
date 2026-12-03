@@ -1,0 +1,12 @@
+{
+  "account_number": "458198728",
+  "as_of": "2026-12-03T14:48:35Z",
+  "total_value": 825.43,
+  "buying_power": 531.48,
+  "positions": [
+    {"symbol": "MA", "quantity": 0.152692},
+    {"symbol": "V", "quantity": 0.235618},
+    {"symbol": "PFE", "quantity": 3.255493}
+  ],
+  "orders_today": []
+}
