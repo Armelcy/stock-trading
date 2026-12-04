@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-03T21:09:55",
+  "last_updated": "2026-12-04T03:05:46",
   "last_run": "2026-11-27T14:46:35Z",
   "last_run_summary": "Black Friday short session. 3/3 held d28. MA $659.97/trail$571.78 live=$661.31. V $424.39/trail$371.08 live=$426.12. PFE $28.46/trail$26.17 live=$28.49, GTC@$24.63 OK. No exits. Action=HOLD.",
-  "oil_price": 84.24,
-  "oil_status": "ok",
+  "oil_price": 83.77,
+  "oil_status": "warn",
   "briefing": {
-    "date": "Dec 02",
-    "signal_date": "2026-12-02",
-    "headline": "4 setup(s). Best: COST (1.0% from 52w high)",
-    "body": "Executor buys at the next 9:45 ET run: fractional shares, 20% of equity each, max 5.",
-    "action": "BUY",
-    "action_detail": "4 share setup(s)"
+    "date": "Dec 03",
+    "signal_date": "2026-12-03",
+    "headline": "No setups today.",
+    "body": "Sitting in cash is the right move -- do not force a trade.",
+    "action": "HOLD",
+    "action_detail": null
   },
   "watchlist": [
     {
@@ -23,10 +23,10 @@
       "status": "watching",
       "day_trade_plan": "Not viable at current budget ($132). Revisit when capital > $300.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-12-03 21:09",
-      "current_price": 430.14,
-      "price_change_pct": -0.69,
-      "vol_ratio_today": 0.67
+      "last_checked": "2026-12-04 03:05",
+      "current_price": 430.33,
+      "price_change_pct": -0.64,
+      "vol_ratio_today": 0.8
     },
     {
       "ticker": "AAPL",
@@ -38,10 +38,10 @@
       "status": "watching",
       "day_trade_plan": "Not viable at current budget ($132). Revisit when capital > $300. Target $315C or $320C for Jul 17 expiry.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-12-03 21:09",
+      "last_checked": "2026-12-04 03:05",
       "current_price": 346.85,
       "price_change_pct": -1.17,
-      "vol_ratio_today": 0.84
+      "vol_ratio_today": 0.89
     },
     {
       "ticker": "RTX",
@@ -53,10 +53,10 @@
       "status": "watching",
       "day_trade_plan": "Not viable at current budget. Earnings Jul 23 means Jul 17 expiry only. Need $400 to trade 1 contract properly.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-12-03 21:09",
-      "current_price": 205.42,
-      "price_change_pct": 0.81,
-      "vol_ratio_today": 0.77
+      "last_checked": "2026-12-04 03:05",
+      "current_price": 205.49,
+      "price_change_pct": 0.85,
+      "vol_ratio_today": 1.14
     },
     {
       "ticker": "GE",
@@ -68,90 +68,13 @@
       "status": "watching",
       "day_trade_plan": "BLACKOUT until Jul 17 (earnings Jul 16). Reassess after.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-12-03 21:09",
-      "current_price": 339.46,
-      "price_change_pct": 0.38,
-      "vol_ratio_today": 1.12
+      "last_checked": "2026-12-04 03:05",
+      "current_price": 339.54,
+      "price_change_pct": 0.41,
+      "vol_ratio_today": 1.47
     }
   ],
-  "opportunities": [
-    {
-      "ticker": "COST",
-      "price": 1090.29,
-      "52w_high": 1101.3,
-      "dist_pct": 1.0,
-      "vol_ratio": 0.86,
-      "rs_delta": 0.001,
-      "score": 80.0,
-      "stop": 926.75,
-      "call_ref": {
-        "expiry": "2027-02-19",
-        "dte": 78,
-        "strike": 980.0,
-        "mid": 134.1,
-        "cost": 13410.0,
-        "spread_pct": 6.3,
-        "breakeven": 1114.1
-      }
-    },
-    {
-      "ticker": "MA",
-      "price": 672.19,
-      "52w_high": 681.99,
-      "dist_pct": 1.44,
-      "vol_ratio": 0.9,
-      "rs_delta": 0.0322,
-      "score": 71.3,
-      "stop": 571.36,
-      "call_ref": {
-        "expiry": "2027-02-19",
-        "dte": 78,
-        "strike": 600.0,
-        "mid": 78.2,
-        "cost": 7820.0,
-        "spread_pct": 6.9,
-        "breakeven": 678.2
-      }
-    },
-    {
-      "ticker": "EMR",
-      "price": 167.8,
-      "52w_high": 171.39,
-      "dist_pct": 2.09,
-      "vol_ratio": 1.0,
-      "rs_delta": 0.0456,
-      "score": 58.1,
-      "stop": 142.63,
-      "call_ref": {
-        "expiry": "2027-03-19",
-        "dte": 106,
-        "strike": 150.0,
-        "mid": 25.9,
-        "cost": 2590.0,
-        "spread_pct": 12.4,
-        "breakeven": 175.9
-      }
-    },
-    {
-      "ticker": "UNP",
-      "price": 303.54,
-      "52w_high": 314.53,
-      "dist_pct": 3.49,
-      "vol_ratio": 1.04,
-      "rs_delta": 0.0132,
-      "score": 30.1,
-      "stop": 258.01,
-      "call_ref": {
-        "expiry": "2027-02-19",
-        "dte": 78,
-        "strike": 270.0,
-        "mid": 37.5,
-        "cost": 3750.0,
-        "spread_pct": 6.9,
-        "breakeven": 307.5
-      }
-    }
-  ],
+  "opportunities": [],
   "positions": [
     {
       "ticker": "PFE",
@@ -215,9 +138,9 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.152692 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 666.77,
-      "current_value": 101.81,
-      "pnl": 7.33,
+      "last_price": 666.83,
+      "current_value": 101.82,
+      "pnl": 7.34,
       "pnl_pct": 7.8
     },
     {
@@ -236,9 +159,9 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.235618 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 430.14,
-      "current_value": 101.35,
-      "pnl": 6.87,
+      "last_price": 430.33,
+      "current_value": 101.39,
+      "pnl": 6.91,
       "pnl_pct": 7.3
     },
     {
@@ -257,10 +180,10 @@
       "stop_order_id": "6aec970d-51f8-4034-9007-0ba369ef5f7f",
       "stop_price": 24.63,
       "note": "Disaster stop placed for 3 whole shares; 0.255493 fractional remainder unprotected. Qty updated 3.20816\u21923.255493 to match RH.",
-      "last_price": 28.31,
-      "current_value": 92.16,
-      "pnl": -2.32,
-      "pnl_pct": -2.5
+      "last_price": 28.32,
+      "current_value": 92.2,
+      "pnl": -2.28,
+      "pnl_pct": -2.4
     }
   ],
   "trade_history": [
@@ -539,7 +462,7 @@
         "total_pnl": -115.0
       }
     },
-    "last_computed": "2026-12-03T21:09:55"
+    "last_computed": "2026-12-04T03:05:46"
   },
   "circuit_breaker": {
     "active": false,
@@ -721,7 +644,7 @@
     "started": "2026-11-27",
     "open": null,
     "closed": [],
-    "last_entry_signal": "2026-12-02",
+    "last_entry_signal": "2026-12-03",
     "summary": {
       "trades": 0,
       "wins": 0,
