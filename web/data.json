@@ -602,9 +602,33 @@
     {
       "timestamp": "2026-12-04T14:46:00Z",
       "message": "PFE GTC stop_market order 6aec970d at $24.63 — confirmed active (state: confirmed, qty 3sh)."
+    },
+    {
+      "timestamp": "2026-12-04T20:44:00Z",
+      "message": "Backstop 15:44 ET: 5 positions checked (MA/V/PFE/COST/EMR), 0 sold. All prices above 15% trailing stops. MA $666.66>$571.78, V $431.20>$371.08, PFE $28.86>$26.17, COST $1105.03>$937.58, EMR $167.42>$144.15."
+    },
+    {
+      "timestamp": "2026-12-04T20:44:00Z",
+      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-04T20:44:00Z",
+      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-04T20:44:00Z",
+      "message": "Dead-man check: COST has no disaster stop (fractional qty 0.149660 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-04T20:44:00Z",
+      "message": "Dead-man check: EMR has no disaster stop (fractional qty 0.973406 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-04T20:44:00Z",
+      "message": "Dead-man check: PFE GTC stop_market order 6aec970d at $24.63 — confirmed active in morning run (14:46 UTC)."
     }
   ],
-  "backstop_last_run": "2026-12-03T20:46:01Z",
+  "backstop_last_run": "2026-12-04T20:44:00Z",
   "paper_options": {
     "note": "PAPER ONLY - pretend trades, never placed. Executor must ignore.",
     "started": "2026-11-27",
