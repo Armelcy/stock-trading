@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-09T14:42:48",
-  "last_run": "2026-12-04T14:46:00Z",
-  "last_run_summary": "5 open (MA/V/PFE d33 no exit; COST/EMR reconciled d0). Action=HOLD no entries. PFE stop $24.63 OK.",
+  "last_updated": "2026-12-09T14:46:00",
+  "last_run": "2026-12-09T14:46:00Z",
+  "last_run_summary": "5 open (MA d36/no exit, V d36/no exit, PFE d36/no exit, COST d2/no exit, EMR d2/no exit). Action=HOLD, no entries.",
   "oil_price": 83.08,
   "oil_status": "warn",
   "briefing": {
@@ -128,20 +128,20 @@
       "entry_price": 618.7599,
       "entry_cost": 94.48,
       "entry_date": "2026-10-16",
-      "peak_close": 672.68,
-      "trail": 571.78,
-      "days_held": 33,
-      "last_close": 666.83,
+      "peak_close": 677.43,
+      "trail": 575.82,
+      "days_held": 36,
+      "last_close": 677.43,
       "status": "open",
       "order_id": "6ad22ad4-6cd0-40f6-a5bd-2f874ea1196e",
       "strategy": "shares_momentum_v4",
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.152692 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 678.07,
-      "current_value": 103.54,
-      "pnl": 9.06,
-      "pnl_pct": 9.6
+      "last_price": 679.515,
+      "current_value": 103.74,
+      "pnl": 9.26,
+      "pnl_pct": 9.8
     },
     {
       "ticker": "V",
@@ -149,20 +149,20 @@
       "entry_price": 401.7099,
       "entry_cost": 94.48,
       "entry_date": "2026-10-16",
-      "peak_close": 436.57,
-      "trail": 371.08,
-      "days_held": 33,
-      "last_close": 430.33,
+      "peak_close": 437.47,
+      "trail": 371.85,
+      "days_held": 36,
+      "last_close": 437.47,
       "status": "open",
       "order_id": "6ad22ad6-4782-40fd-8beb-b8271f0580c5",
       "strategy": "shares_momentum_v4",
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.235618 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 438.64,
-      "current_value": 103.35,
-      "pnl": 8.87,
-      "pnl_pct": 9.4
+      "last_price": 439.92,
+      "current_value": 103.65,
+      "pnl": 9.17,
+      "pnl_pct": 9.7
     },
     {
       "ticker": "PFE",
@@ -172,18 +172,18 @@
       "entry_date": "2026-10-16",
       "peak_close": 30.79,
       "trail": 26.17,
-      "days_held": 33,
-      "last_close": 28.32,
+      "days_held": 36,
+      "last_close": 28.73,
       "status": "open",
       "order_id": "6ad22ad7-12ed-4d23-a251-22f28c34d1ce",
       "strategy": "shares_momentum_v4",
       "stop_order_id": "6aec970d-51f8-4034-9007-0ba369ef5f7f",
       "stop_price": 24.63,
       "note": "Disaster stop placed for 3 whole shares; 0.255493 fractional remainder unprotected. Qty updated 3.20816\u21923.255493 to match RH.",
-      "last_price": 28.66,
-      "current_value": 93.3,
-      "pnl": -1.18,
-      "pnl_pct": -1.2
+      "last_price": 28.76,
+      "current_value": 93.63,
+      "pnl": -0.85,
+      "pnl_pct": -0.9
     },
     {
       "ticker": "COST",
@@ -193,18 +193,18 @@
       "entry_date": "2026-12-04",
       "peak_close": 1103.03,
       "trail": 937.58,
-      "days_held": 0,
-      "last_close": null,
+      "days_held": 2,
+      "last_close": 1085.86,
       "status": "open",
       "order_id": null,
       "strategy": "shares_momentum_v4",
       "stop_order_id": null,
       "stop_price": null,
       "note": "Reconciled 2026-12-04: position was in Robinhood but missing from data.json (bought ~2026-12-03). Disaster stop rejected: fractional qty 0.149660 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 1084.0,
-      "current_value": 162.23,
-      "pnl": -2.85,
-      "pnl_pct": -1.7
+      "last_price": 1083.03,
+      "current_value": 162.09,
+      "pnl": -2.99,
+      "pnl_pct": -1.8
     },
     {
       "ticker": "EMR",
@@ -214,18 +214,18 @@
       "entry_date": "2026-12-04",
       "peak_close": 169.59,
       "trail": 144.15,
-      "days_held": 0,
-      "last_close": null,
+      "days_held": 2,
+      "last_close": 161.98,
       "status": "open",
       "order_id": null,
       "strategy": "shares_momentum_v4",
       "stop_order_id": null,
       "stop_price": null,
       "note": "Reconciled 2026-12-04: position was in Robinhood but missing from data.json (bought ~2026-12-03). Disaster stop rejected: fractional qty 0.973406 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 161.38,
-      "current_value": 157.09,
-      "pnl": -7.99,
-      "pnl_pct": -4.8
+      "last_price": 160.12,
+      "current_value": 155.86,
+      "pnl": -9.22,
+      "pnl_pct": -5.6
     }
   ],
   "trade_history": [
@@ -357,7 +357,7 @@
   ],
   "portfolio": {
     "starting_balance": 1130.0,
-    "current_balance": 830.68,
+    "current_balance": 820.27,
     "committed": 613.6,
     "available": 201.32,
     "hwm": 837.67,
@@ -524,106 +524,6 @@
   },
   "alerts": [
     {
-      "timestamp": "2026-12-01T20:45:20Z",
-      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-01T20:45:20Z",
-      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-02T20:44:43Z",
-      "message": "\u26a0\ufe0f Morning executor did not run today (last_run: 2026-11-27, today: 2026-12-02). Verify pipeline."
-    },
-    {
-      "timestamp": "2026-12-02T20:44:43Z",
-      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-02T20:44:43Z",
-      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-03T20:46:01Z",
-      "message": "\u26a0\ufe0f BACKSTOP: unknown position COST x0.149660 (avg buy $1103.03, intraday \u2014 bought today). No record in data.json. Trailing stop threshold $937.58; live price $1097.06 \u2014 no sell triggered."
-    },
-    {
-      "timestamp": "2026-12-03T20:46:01Z",
-      "message": "\u26a0\ufe0f BACKSTOP: unknown position EMR x0.973406 (avg buy $169.59, intraday \u2014 bought today). No record in data.json. Trailing stop threshold $144.15; live price $170.00 \u2014 no sell triggered."
-    },
-    {
-      "timestamp": "2026-12-03T20:46:01Z",
-      "message": "\u26a0\ufe0f Morning executor did not run today (last_run: 2026-11-27, today: 2026-12-03). COST and EMR appear as new Robinhood positions but are not recorded in data.json. Verify pipeline."
-    },
-    {
-      "timestamp": "2026-12-03T20:46:01Z",
-      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-03T20:46:01Z",
-      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-03T20:46:01Z",
-      "message": "Dead-man check: COST has no disaster stop (new position, untracked in data.json). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-03T20:46:01Z",
-      "message": "Dead-man check: EMR has no disaster stop (new position, untracked in data.json). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-03T20:46:01Z",
-      "message": "Dead-man check: PFE GTC stop_market order 6aec970d at $24.63 \u2014 confirmed active."
-    },
-    {
-      "timestamp": "2026-12-04T14:46:00Z",
-      "message": "\u26a0\ufe0f RECONCILE: COST x0.149660 was missing from data.json \u2014 restored (avg buy $1103.03, entry_date 2026-12-04, peak_close $1103.03)."
-    },
-    {
-      "timestamp": "2026-12-04T14:46:00Z",
-      "message": "\u26a0\ufe0f RECONCILE: EMR x0.973406 was missing from data.json \u2014 restored (avg buy $169.59, entry_date 2026-12-04, peak_close $169.59)."
-    },
-    {
-      "timestamp": "2026-12-04T14:46:00Z",
-      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-04T14:46:00Z",
-      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-04T14:46:00Z",
-      "message": "Dead-man check: COST has no disaster stop (fractional qty 0.149660 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-04T14:46:00Z",
-      "message": "Dead-man check: EMR has no disaster stop (fractional qty 0.973406 < 1 share, GTC stop_market not supported by broker). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-04T14:46:00Z",
-      "message": "PFE GTC stop_market order 6aec970d at $24.63 \u2014 confirmed active (state: confirmed, qty 3sh)."
-    },
-    {
-      "timestamp": "2026-12-04T20:44:00Z",
-      "message": "Backstop 15:44 ET: 5 positions checked (MA/V/PFE/COST/EMR), 0 sold. All prices above 15% trailing stops. MA $666.66>$571.78, V $431.20>$371.08, PFE $28.86>$26.17, COST $1105.03>$937.58, EMR $167.42>$144.15."
-    },
-    {
-      "timestamp": "2026-12-04T20:44:00Z",
-      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-04T20:44:00Z",
-      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-04T20:44:00Z",
-      "message": "Dead-man check: COST has no disaster stop (fractional qty 0.149660 < 1 share). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-04T20:44:00Z",
-      "message": "Dead-man check: EMR has no disaster stop (fractional qty 0.973406 < 1 share). Backstop runs are the protection."
-    },
-    {
       "timestamp": "2026-12-04T20:44:00Z",
       "message": "Dead-man check: PFE GTC stop_market order 6aec970d at $24.63 \u2014 confirmed active in morning run (14:46 UTC)."
     },
@@ -682,6 +582,26 @@
     {
       "timestamp": "2026-12-08T20:44:48Z",
       "message": "Backstop 15:44 ET: 5 positions checked (MA/V/PFE/COST/EMR), 0 sold. MA $678.35>$571.78, V $437.21>$371.08, PFE $28.74>$26.17, COST $1085.54>$937.58, EMR $161.65>$144.15."
+    },
+    {
+      "timestamp": "2026-12-09T14:46:00Z",
+      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-09T14:46:00Z",
+      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-09T14:46:00Z",
+      "message": "Dead-man check: COST has no disaster stop (fractional qty 0.149660 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-09T14:46:00Z",
+      "message": "Dead-man check: EMR has no disaster stop (fractional qty 0.973406 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-09T14:46:00Z",
+      "message": "PFE GTC stop_market order 6aec970d at $24.63 \u2014 confirmed active (state: confirmed, qty 3sh)."
     }
   ],
   "backstop_last_run": "2026-12-08T20:44:48Z",
