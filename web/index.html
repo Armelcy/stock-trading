@@ -319,6 +319,7 @@
   <div class="section-title">Trade History</div>
   <div id="hist-content"></div>
   <div id="paper-content" style="margin-top:20px"></div>
+  <div id="playbook-content" style="margin-top:20px"></div>
 </div>
 
 <!-- PORTFOLIO -->
@@ -381,6 +382,7 @@
     renderWatchlist();
     renderHistory();
     renderPaperOptions();
+    renderPlaybookPaper();
     renderPortfolio();
   }
 
@@ -724,6 +726,35 @@
         html += `<tr><td>${t.opened}</td><td><strong>${t.ticker}</strong> $${t.strike}C</td>
           <td>$${t.entry.toFixed(2)}</td><td>$${t.exit.toFixed(2)}</td>
           <td class="${t.pnl >= 0 ? 'win' : 'loss'}">${t.pnl >= 0 ? '+' : '-'}$${Math.abs(t.pnl).toFixed(2)}</td><td>${t.reason}</td></tr>`;
+      });
+      html += '</tbody></table></div>';
+    }
+    el.innerHTML = html;
+  }
+
+  function renderPlaybookPaper() {
+    const el = document.getElementById('playbook-content');
+    const b = data.paper_playbook;
+    if (!b) { el.innerHTML = ''; return; }
+    const s = b.summary || {};
+    const open = b.open || [];
+    let html = `<div class="card">
+      <div class="card-header"><strong>📝 Playbook paper calls</strong>
+        <span class="call-ref-sub">pretend trades, no money · since ${b.started}</span></div>
+      <div class="call-ref-sub" style="margin:6px 0 10px">Near-the-money calls from the screening playbook. Entry at the ask, marked at the bid, take profit +80%, stop -50%, settle at expiry. Compared with just owning the stock.</div>
+      <div class="grid3">
+        <div class="stat"><div class="label">Closed</div><div class="value">${s.trades || 0}</div></div>
+        <div class="stat"><div class="label">Avg call return</div><div class="value">${s.avg_ret_pct == null ? 'n/a' : fmtPct(s.avg_ret_pct)}</div></div>
+        <div class="stat"><div class="label">Avg stock return</div><div class="value">${s.avg_stock_ret_pct == null ? 'n/a' : fmtPct(s.avg_stock_ret_pct)}</div></div>
+      </div>
+    </div>`;
+    if (open.length) {
+      html += `<div class="table-wrap"><table><thead><tr><th>Call</th><th>Expiry</th><th>Entry</th><th>Now</th><th>Call</th><th>Stock</th></tr></thead><tbody>`;
+      open.forEach(o => {
+        html += `<tr><td><strong>${o.ticker}</strong> $${o.strike}C</td><td>${o.expiry}</td>
+          <td>$${o.entry.toFixed(2)}</td><td>${o.last_bid == null ? 'n/a' : '$' + o.last_bid.toFixed(2)}</td>
+          <td class="${(o.ret_pct || 0) >= 0 ? 'win' : 'loss'}">${o.ret_pct == null ? 'n/a' : fmtPct(o.ret_pct)}</td>
+          <td class="${(o.stock_ret_pct || 0) >= 0 ? 'win' : 'loss'}">${o.stock_ret_pct == null ? 'n/a' : fmtPct(o.stock_ret_pct)}</td></tr>`;
       });
       html += '</tbody></table></div>';
     }

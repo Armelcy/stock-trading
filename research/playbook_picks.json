@@ -1,0 +1,38 @@
+[
+  {
+    "id": "2026-12-09-WMB-75C-20270115",
+    "run": "2026-12-09",
+    "rank": 1,
+    "ticker": "WMB",
+    "strike": 75.0,
+    "expiry": "2027-01-15",
+    "opened": "2026-12-09",
+    "entry": 1.75,
+    "stock_entry": 73.28,
+    "note": "Dec 9 close quotes: bid 1.50 / ask 1.75, OI 7,442. Entry at the ask."
+  },
+  {
+    "id": "2026-12-09-LNG-330C-20270115",
+    "run": "2026-12-09",
+    "rank": 2,
+    "ticker": "LNG",
+    "strike": 330.0,
+    "expiry": "2027-01-15",
+    "opened": "2026-12-09",
+    "entry": 9.5,
+    "stock_entry": 323.39,
+    "note": "Dec 9 close quotes: bid 8.70 / ask 9.50, OI 1,291. Entry at the ask."
+  },
+  {
+    "id": "2026-12-09-CVX-210C-20270115",
+    "run": "2026-12-09",
+    "rank": 3,
+    "ticker": "CVX",
+    "strike": 210.0,
+    "expiry": "2027-01-15",
+    "opened": "2026-12-09",
+    "entry": 9.05,
+    "stock_entry": 212.37,
+    "note": "Dec 9 close quotes: bid 8.25 / ask 9.05, OI 12,229. Entry at the ask. Broadcom left out: its quote predates the after-hours jump."
+  }
+]

@@ -67,6 +67,9 @@ Ranked by distance from the 52w high, closest first.
 ### Paper options (Nov 27 2026)
 `data.json.paper_options` is written by `paper_options.py` (GitHub Actions, after the screener). It holds **pretend** 90-DTE ~10%-ITM call trades on picks under $60, to test `research/cheap_calls.py` out of sample. **Executor and backstop must never trade, reconcile, or count it.** Review in Feb 2027 (~$1,700 account): adopt one real call slot only if the paper trades hold up.
 
+### Playbook paper calls (Dec 10 2026)
+`data.json.paper_playbook` is written by `paper_playbook.py` (GitHub Actions, after `paper_options.py`) from `research/playbook_picks.json`. It holds **pretend** near-the-money calls picked by the screening playbook (`research/playbook/screening-playbook.md`), to test whether that method beats owning the stock after option costs. Exits are fixed in advance: +80% take profit, -50% stop, settle at expiry. **Executor and backstop must never trade, reconcile, or count it.** Each playbook run appends its finalists to the picks file. First expiry Jan 15 2027; judge the method only after ~20 closed picks.
+
 ### Removed in v4 (untested for shares)
 VIX gate, oil/energy gate, earnings blackout and bonus, every option filter (premium, OI, IV, expiry).
 

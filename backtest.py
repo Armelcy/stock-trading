@@ -62,6 +62,7 @@ SECTOR_ETFS = {
     "COST": "XLP", "HD": "XLY", "NKE": "XLY", "MCD": "XLP",
     "SLB": "XLE", "MPC": "XLE", "XOM": "XLE", "CVX": "XLE",
     "OXY": "XLE", "HAL": "XLE",
+    "WMB": "XLE", "LNG": "XLE", "TRGP": "XLE",   # added Dec 10 2026 from the screening playbook
 }
 TICKERS = list(SECTOR_ETFS)
 
