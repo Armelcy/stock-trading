@@ -42,6 +42,10 @@ jobs:
         continue-on-error: true
         run: python paper_options.py
 
+      - name: Paper playbook tracker (pretend trades, never placed)
+        continue-on-error: true
+        run: python paper_playbook.py
+
       - name: Update dashboard (position marks)
         run: python update_dashboard.py
 
