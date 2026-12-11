@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-10T16:46:00",
+  "last_updated": "2026-12-11T11:07:16",
   "last_run": "2026-12-10T14:47:55Z",
   "last_run_summary": "5 open (MA d37 +8.4%, V d37 +8.6%, PFE d37 -1.4%, COST d3 -2.6%, EMR d3 -6.1%). No exits. HOLD (market regime). No entries.",
-  "oil_price": 81.61,
+  "oil_price": 77.16,
   "oil_status": "warn",
   "briefing": {
-    "date": "Dec 09",
-    "signal_date": "2026-12-09",
+    "date": "Dec 10",
+    "signal_date": "2026-12-10",
     "headline": "Market downtrend -- no entries.",
     "body": "SPY closed below its 20-day MA. Open positions keep their trailing stops.",
     "action": "HOLD",
@@ -23,10 +23,10 @@
       "status": "watching",
       "day_trade_plan": "Not viable at current budget ($132). Revisit when capital > $300.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-12-10 16:45",
-      "current_price": 431.2,
-      "price_change_pct": -1.94,
-      "vol_ratio_today": 0.31
+      "last_checked": "2026-12-11 11:07",
+      "current_price": 430.51,
+      "price_change_pct": -2.09,
+      "vol_ratio_today": 0.97
     },
     {
       "ticker": "AAPL",
@@ -37,11 +37,11 @@
       "watch_for": "Confirm earnings date \u2014 if after Aug 1, safe to trade July expiry. Account needs $300+ for ATM calls. Watch for continued momentum above $305.",
       "status": "watching",
       "day_trade_plan": "Not viable at current budget ($132). Revisit when capital > $300. Target $315C or $320C for Jul 17 expiry.",
-      "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-12-10 16:45",
-      "current_price": 345.17,
-      "price_change_pct": -2.02,
-      "vol_ratio_today": 0.34
+      "signal": "WATCH -- mild dip. Wait for volume confirmation.",
+      "last_checked": "2026-12-11 11:07",
+      "current_price": 341.43,
+      "price_change_pct": -3.08,
+      "vol_ratio_today": 1.15
     },
     {
       "ticker": "RTX",
@@ -53,10 +53,10 @@
       "status": "watching",
       "day_trade_plan": "Not viable at current budget. Earnings Jul 23 means Jul 17 expiry only. Need $400 to trade 1 contract properly.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-12-10 16:45",
-      "current_price": 203.22,
-      "price_change_pct": -1.17,
-      "vol_ratio_today": 0.37
+      "last_checked": "2026-12-11 11:07",
+      "current_price": 204.72,
+      "price_change_pct": -0.44,
+      "vol_ratio_today": 1.13
     },
     {
       "ticker": "GE",
@@ -67,11 +67,11 @@
       "watch_for": "Earnings Jul 16. After report, check if momentum continues. Then evaluate Aug calls if account > $300.",
       "status": "watching",
       "day_trade_plan": "BLACKOUT until Jul 17 (earnings Jul 16). Reassess after.",
-      "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-12-10 16:45",
-      "current_price": 337.45,
-      "price_change_pct": -2.5,
-      "vol_ratio_today": 0.34
+      "signal": "WATCH -- mild dip. Wait for volume confirmation.",
+      "last_checked": "2026-12-11 11:07",
+      "current_price": 335.0,
+      "price_change_pct": -3.21,
+      "vol_ratio_today": 1.03
     }
   ],
   "opportunities": [],
@@ -138,10 +138,10 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.152692 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 665.15,
-      "current_value": 101.56,
-      "pnl": 7.08,
-      "pnl_pct": 7.5
+      "last_price": 663.34,
+      "current_value": 101.29,
+      "pnl": 6.81,
+      "pnl_pct": 7.2
     },
     {
       "ticker": "V",
@@ -159,10 +159,10 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.235618 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 431.2,
-      "current_value": 101.6,
-      "pnl": 7.12,
-      "pnl_pct": 7.5
+      "last_price": 430.51,
+      "current_value": 101.44,
+      "pnl": 6.96,
+      "pnl_pct": 7.4
     },
     {
       "ticker": "PFE",
@@ -180,10 +180,10 @@
       "stop_order_id": "6aec970d-51f8-4034-9007-0ba369ef5f7f",
       "stop_price": 24.63,
       "note": "Disaster stop placed for 3 whole shares; 0.255493 fractional remainder unprotected. Qty updated 3.20816\u21923.255493 to match RH.",
-      "last_price": 28.3,
-      "current_value": 92.13,
-      "pnl": -2.35,
-      "pnl_pct": -2.5
+      "last_price": 28.05,
+      "current_value": 91.32,
+      "pnl": -3.16,
+      "pnl_pct": -3.3
     },
     {
       "ticker": "COST",
@@ -201,10 +201,10 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Reconciled 2026-12-04: position was in Robinhood but missing from data.json (bought ~2026-12-03). Disaster stop rejected: fractional qty 0.149660 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 1071.94,
-      "current_value": 160.43,
-      "pnl": -4.65,
-      "pnl_pct": -2.8
+      "last_price": 1066.32,
+      "current_value": 159.59,
+      "pnl": -5.49,
+      "pnl_pct": -3.3
     },
     {
       "ticker": "EMR",
@@ -222,10 +222,10 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Reconciled 2026-12-04: position was in Robinhood but missing from data.json (bought ~2026-12-03). Disaster stop rejected: fractional qty 0.973406 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 154.54,
-      "current_value": 150.43,
-      "pnl": -14.65,
-      "pnl_pct": -8.9
+      "last_price": 152.84,
+      "current_value": 148.78,
+      "pnl": -16.3,
+      "pnl_pct": -9.9
     }
   ],
   "trade_history": [
@@ -504,7 +504,7 @@
         "total_pnl": -115.0
       }
     },
-    "last_computed": "2026-12-10T16:46:00"
+    "last_computed": "2026-12-11T11:07:16"
   },
   "circuit_breaker": {
     "active": false,
@@ -634,7 +634,7 @@
     "started": "2026-11-27",
     "open": null,
     "closed": [],
-    "last_entry_signal": "2026-12-09",
+    "last_entry_signal": "2026-12-10",
     "summary": {
       "trades": 0,
       "wins": 0,
@@ -658,11 +658,11 @@
         "stock_entry": 73.28,
         "note": "Dec 9 close quotes: bid 1.50 / ask 1.75, OI 7,442. Entry at the ask.",
         "breakeven": 76.75,
-        "last_stock": 71.8,
-        "stock_ret_pct": -2.0,
-        "last_bid": 1.15,
-        "last_marked": "2026-12-10",
-        "ret_pct": -34.3
+        "last_stock": 71.18,
+        "stock_ret_pct": -2.9,
+        "last_bid": 1.03,
+        "last_marked": "2026-12-11",
+        "ret_pct": -41.4
       },
       {
         "id": "2026-12-09-LNG-330C-20270115",
@@ -676,11 +676,11 @@
         "stock_entry": 323.39,
         "note": "Dec 9 close quotes: bid 8.70 / ask 9.50, OI 1,291. Entry at the ask.",
         "breakeven": 339.5,
-        "last_stock": 320.97,
-        "stock_ret_pct": -0.7,
-        "last_bid": 8.0,
-        "last_marked": "2026-12-10",
-        "ret_pct": -15.8
+        "last_stock": 320.84,
+        "stock_ret_pct": -0.8,
+        "last_bid": 7.6,
+        "last_marked": "2026-12-11",
+        "ret_pct": -20.0
       },
       {
         "id": "2026-12-09-CVX-210C-20270115",
@@ -694,11 +694,11 @@
         "stock_entry": 212.37,
         "note": "Dec 9 close quotes: bid 8.25 / ask 9.05, OI 12,229. Entry at the ask. Broadcom left out: its quote predates the after-hours jump.",
         "breakeven": 219.05,
-        "last_stock": 210.26,
-        "stock_ret_pct": -1.0,
-        "last_bid": 7.65,
-        "last_marked": "2026-12-10",
-        "ret_pct": -15.5
+        "last_stock": 210.08,
+        "stock_ret_pct": -1.1,
+        "last_bid": 7.32,
+        "last_marked": "2026-12-11",
+        "ret_pct": -19.2
       }
     ],
     "closed": [],
