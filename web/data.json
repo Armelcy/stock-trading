@@ -602,9 +602,33 @@
     {
       "timestamp": "2026-12-15T14:47:06Z",
       "message": "\u26a0\ufe0f EMR trail warning: last_close $154.41, trail $144.15 \u2014 $10.26 above stop. Monitor closely."
+    },
+    {
+      "timestamp": "2026-12-15T20:35:00Z",
+      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-15T20:35:00Z",
+      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-15T20:35:00Z",
+      "message": "Dead-man check: COST has no disaster stop (fractional qty 0.149660 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-15T20:35:00Z",
+      "message": "Dead-man check: EMR has no disaster stop (fractional qty 0.973406 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-15T20:35:00Z",
+      "message": "Dead-man check: PFE GTC stop_market order 6aec970d at $24.63 \u2014 confirmed active (state: confirmed, qty 3sh)."
+    },
+    {
+      "timestamp": "2026-12-15T20:35:00Z",
+      "message": "Backstop 15:34 ET: 5 positions checked (MA/V/PFE/COST/EMR), 0 sold. MA $641.94>$575.82, V $418.20>$373.76, PFE $26.54>$26.17 \u26a0\ufe0f near stop, COST $1019.62>$937.58, EMR $151.42>$144.15 \u26a0\ufe0f near stop."
     }
   ],
-  "backstop_last_run": "2026-12-14T20:34:30Z",
+  "backstop_last_run": "2026-12-15T20:35:00Z",
   "paper_options": {
     "note": "PAPER ONLY - pretend trades, never placed. Executor must ignore.",
     "started": "2026-11-27",
