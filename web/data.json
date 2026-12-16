@@ -174,16 +174,19 @@
       "trail": 26.17,
       "days_held": 41,
       "last_close": 26.59,
-      "status": "open",
+      "status": "closed",
       "order_id": "6ad22ad7-12ed-4d23-a251-22f28c34d1ce",
       "strategy": "shares_momentum_v4",
-      "stop_order_id": "6aec970d-51f8-4034-9007-0ba369ef5f7f",
-      "stop_price": 24.63,
-      "note": "Disaster stop placed for 3 whole shares; 0.255493 fractional remainder unprotected. Qty updated 3.20816→3.255493 to match RH.",
-      "last_price": 25.84,
-      "current_value": 84.13,
-      "pnl": -10.35,
-      "pnl_pct": -11.0
+      "stop_order_id": null,
+      "stop_price": null,
+      "note": "Disaster stop cancelled before backstop market sell. Exit: backstop trailing stop (live $25.505 ≤ trail $26.17).",
+      "exit": 25.5027,
+      "exit_value": 83.02,
+      "pnl": -11.46,
+      "pnl_pct": -12.1,
+      "exit_reason": "backstop trailing stop",
+      "closed_at": "2026-12-16T20:35:06Z",
+      "exit_order_id": "6b22f5fa-da5e-496e-af04-9faf028bfd75"
     },
     {
       "ticker": "COST",
@@ -352,6 +355,24 @@
       "exit_reason": "stop_loss",
       "closed_at": "2026-10-02T13:48:09Z",
       "exit_order_id": "6abfb618-8906-4e16-a2bf-17f5066505fa",
+      "status": "closed"
+    },
+    {
+      "date": "2026-10-16",
+      "ticker": "PFE",
+      "direction": "shares",
+      "strategy": "shares_momentum_v4",
+      "quantity": 3.255493,
+      "entry_price": 29.4499,
+      "entry_cost": 94.48,
+      "exit": 25.5027,
+      "exit_value": 83.02,
+      "pnl": -11.46,
+      "pnl_pct": -12.1,
+      "exit_reason": "backstop trailing stop",
+      "closed_at": "2026-12-16T20:35:06Z",
+      "exit_order_id": "6b22f5fa-da5e-496e-af04-9faf028bfd75",
+      "days_held": 41,
       "status": "closed"
     }
   ],
@@ -602,9 +623,33 @@
     {
       "timestamp": "2026-12-16T14:50:00Z",
       "message": "⚠️ PFE live $25.84 < trail $26.17 (last_close $26.59). Executor uses completed closes — no exit at 09:45. Backstop 3:30 PM ET will check live price."
+    },
+    {
+      "timestamp": "2026-12-16T20:35:06Z",
+      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-16T20:35:06Z",
+      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-16T20:35:06Z",
+      "message": "Dead-man check: COST has no disaster stop (fractional qty 0.149660 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-16T20:35:06Z",
+      "message": "Dead-man check: EMR has no disaster stop (fractional qty 0.973406 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-16T20:35:06Z",
+      "message": "SOLD PFE: 3.255493sh @ $25.5027. Trail hit: live $25.505 ≤ $26.17. entry $29.4499, pnl -$11.46 (-12.1%). exit_order 6b22f5fa filled."
+    },
+    {
+      "timestamp": "2026-12-16T20:35:06Z",
+      "message": "Backstop 15:34 ET: 5 positions checked (MA/V/PFE/COST/EMR), 1 sold (PFE). MA $641.99>$575.82, V $418.38>$373.76, PFE $25.505≤$26.17 → SOLD, COST $1014.42>$937.58, EMR $156.97>$144.15."
     }
   ],
-  "backstop_last_run": "2026-12-15T20:35:00Z",
+  "backstop_last_run": "2026-12-16T20:35:06Z",
   "paper_options": {
     "note": "PAPER ONLY - pretend trades, never placed. Executor must ignore.",
     "started": "2026-11-27",
