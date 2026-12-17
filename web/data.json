@@ -161,7 +161,7 @@
       "note": "Disaster stop rejected: fractional qty 0.235618 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
       "last_price": 419.67,
       "current_value": 98.88,
-      "pnl": 4.40,
+      "pnl": 4.4,
       "pnl_pct": 4.7
     },
     {
@@ -204,7 +204,7 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Reconciled 2026-12-04: position was in Robinhood but missing from data.json (bought ~2026-12-03). Disaster stop rejected: fractional qty 0.149660 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 1011.00,
+      "last_price": 1011.0,
       "current_value": 151.31,
       "pnl": -13.77,
       "pnl_pct": -8.3
@@ -623,9 +623,29 @@
     {
       "timestamp": "2026-12-17T14:45:36Z",
       "message": "Executor 09:45 ET: 4 positions (MA d42 last $642.64 trail $575.82, V d42 last $418.96 trail $373.76, COST d8 last $1013.51 trail $937.58, EMR d8 last $156.92 trail $144.15). 0 exits. HOLD (action=HOLD, market regime). No entries."
+    },
+    {
+      "timestamp": "2026-12-17T20:35:12Z",
+      "message": "Dead-man check: MA has no disaster stop (fractional qty 0.152692 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-17T20:35:12Z",
+      "message": "Dead-man check: V has no disaster stop (fractional qty 0.235618 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-17T20:35:12Z",
+      "message": "Dead-man check: COST has no disaster stop (fractional qty 0.149660 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-17T20:35:12Z",
+      "message": "Dead-man check: EMR has no disaster stop (fractional qty 0.973406 < 1 share). Backstop runs are the protection."
+    },
+    {
+      "timestamp": "2026-12-17T20:35:12Z",
+      "message": "Backstop 15:35 ET: 4 positions checked (MA/V/COST/EMR), 0 sold. MA $647.20>$575.82, V $424.00>$373.76, COST $1018.33>$937.58, EMR $158.59>$144.15."
     }
   ],
-  "backstop_last_run": "2026-12-16T20:35:06Z",
+  "backstop_last_run": "2026-12-17T20:35:12Z",
   "paper_options": {
     "note": "PAPER ONLY - pretend trades, never placed. Executor must ignore.",
     "started": "2026-11-27",
