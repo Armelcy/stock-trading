@@ -8,7 +8,7 @@ You are a disciplined trading assistant connected to Robinhood Agentic (account 
 ## Strategy (v4 — shares_momentum_v4, since Oct 15 2026)
 Buy **fractional shares** of stocks near their 52-week high with momentum, then ride them with a 15% trailing stop. **No options.**
 
-Why: `research/shares_live_sim.py` (3y, 57 tickers, next-morning entries, slippage) → +4.4%/trade ±1.6, 58% win rate, positive every year, ~53-day average hold. Every options variant tested had zero or negative expectancy after realistic costs (see `research/strategy_lab.py`). Caveat: the watchlist was picked in 2026, so survivorship bias likely flatters all results.
+Why: `research/shares_live_sim.py` (3y, 57 tickers, next-morning entries, slippage) → +4.4%/trade ±1.6, 58% win rate, positive every year, ~53-day average hold (Oct 2026 window). Re-run Dec 16 2026 on the 3y window to Dec 16 (`research/variants.py`): +3.54%/trade ±1.64, n=346, 56.6% win, ~52-day hold, ~+1.4%/month in trade; 2023 is only 18 trades at +20%, ex-2023 about +2.5%. 12 exit variants (tighter/ATR trails, stale exits, RS-decay, pre-earnings exit) found no improvement inside the CI, so the 15% trail is unchanged. Every options variant tested had zero or negative expectancy after realistic costs (see `research/strategy_lab.py`). Caveat: the watchlist was picked in 2026, so survivorship bias likely flatters all results.
 
 ---
 

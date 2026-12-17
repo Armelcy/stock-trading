@@ -5,3 +5,8 @@ __pycache__/
 ._*
 .vercel
 web/data.local.json
+
+# exit-variant backtest caches (regenerate with research/fetch_cache.py)
+research/cache.pkl
+research/results.pkl
+research/__pycache__/
