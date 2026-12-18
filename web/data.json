@@ -625,7 +625,7 @@
       "message": "Executor 09:45 ET: 4 open (MA d43 +5.5%, V d43 +6.6%, COST d9 -7.3%, EMR d9 -5.4%). 0 exits. HOLD (signal_date 2026-12-17, no setups). No entries. Trails: MA 575.82, V 373.76, COST 937.58, EMR 144.15. No GTC stops possible (fractional only)."
     }
   ],
-  "backstop_last_run": "2026-12-17T20:35:12Z",
+  "backstop_last_run": "2026-12-18T20:34:14Z",
   "paper_options": {
     "note": "PAPER ONLY - pretend trades, never placed. Executor must ignore.",
     "started": "2026-11-27",
