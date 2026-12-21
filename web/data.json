@@ -664,9 +664,13 @@
     {
       "timestamp": "2026-12-21T14:50:00Z",
       "message": "Executor 09:45 ET: 5 open (MA d44 +6.4%, V d44 +7.2%, COST d10 -6.6%, EMR d10 -3.7%, PLTR new). 0 exits. BUY PLTR 0.762456 @ $209.73 filled (signal_date 2026-12-18). No GTC stop (fractional). Trails: MA 575.82, V 373.76, COST 937.58, EMR 144.15, PLTR 178.27."
+    },
+    {
+      "timestamp": "2026-12-21T20:34:13Z",
+      "message": "Backstop: MA, V, COST, EMR, PLTR have no disaster stop (fractional-only, known); software stops only. 0 sold."
     }
   ],
-  "backstop_last_run": "2026-12-18T20:34:14Z",
+  "backstop_last_run": "2026-12-21T20:34:13Z",
   "paper_options": {
     "note": "PAPER ONLY - pretend trades, never placed. Executor must ignore.",
     "started": "2026-11-27",
