@@ -666,7 +666,7 @@
       "message": "Executor 09:45 ET: 5 open (MA d45 +7.8%, V d45 +9.3%, COST d11, EMR d11, PLTR d0). 0 exits, no entries (5/5 slots full, PLTR already held; signal_date 2026-12-21 fresh). No GTC stops (fractional-only). Trails: MA 575.82, V 373.76, COST 937.58, EMR 144.15, PLTR 178.27."
     }
   ],
-  "backstop_last_run": "2026-12-21T20:34:13Z",
+  "backstop_last_run": "2026-12-22T20:34:19Z",
   "paper_options": {
     "note": "PAPER ONLY - pretend trades, never placed. Executor must ignore.",
     "started": "2026-11-27",
