@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-22T14:45:51Z",
+  "last_updated": "2026-12-23T01:42:59",
   "last_run": "2026-12-22T14:45:51Z",
   "last_run_summary": "5 open (MA d45 +7.8%, V d45 +9.3%, COST d11, EMR d11, PLTR d0). 0 exits, no entries (5/5 slots full, PLTR already held; signal_date 2026-12-21 fresh). No GTC stops (fractional-only).",
-  "oil_price": 82.53,
-  "oil_status": "warn",
+  "oil_price": 84.13,
+  "oil_status": "ok",
   "briefing": {
-    "date": "Dec 21",
-    "signal_date": "2026-12-21",
-    "headline": "1 setup(s). Best: PLTR (2.77% from 52w high)",
-    "body": "Executor buys at the next 9:45 ET run: fractional shares, 20% of equity each, max 5.",
-    "action": "BUY",
-    "action_detail": "1 share setup(s)"
+    "date": "Dec 22",
+    "signal_date": "2026-12-22",
+    "headline": "Market downtrend -- no entries.",
+    "body": "SPY closed below its 20-day MA. Open positions keep their trailing stops.",
+    "action": "HOLD",
+    "action_detail": "Market regime filter"
   },
   "watchlist": [
     {
@@ -23,10 +23,10 @@
       "status": "watching",
       "day_trade_plan": "Not viable at current budget ($132). Revisit when capital > $300.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-12-22 08:46",
+      "last_checked": "2026-12-23 01:42",
       "current_price": 432.7,
       "price_change_pct": 1.05,
-      "vol_ratio_today": 0.57
+      "vol_ratio_today": 0.58
     },
     {
       "ticker": "AAPL",
@@ -38,10 +38,10 @@
       "status": "watching",
       "day_trade_plan": "Not viable at current budget ($132). Revisit when capital > $300. Target $315C or $320C for Jul 17 expiry.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-12-22 08:46",
+      "last_checked": "2026-12-23 01:42",
       "current_price": 342.01,
       "price_change_pct": 1.26,
-      "vol_ratio_today": 0.56
+      "vol_ratio_today": 0.48
     },
     {
       "ticker": "RTX",
@@ -53,10 +53,10 @@
       "status": "watching",
       "day_trade_plan": "Not viable at current budget. Earnings Jul 23 means Jul 17 expiry only. Need $400 to trade 1 contract properly.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-12-22 08:46",
+      "last_checked": "2026-12-23 01:42",
       "current_price": 205.41,
       "price_change_pct": 1.84,
-      "vol_ratio_today": 0.67
+      "vol_ratio_today": 0.62
     },
     {
       "ticker": "GE",
@@ -68,33 +68,13 @@
       "status": "watching",
       "day_trade_plan": "BLACKOUT until Jul 17 (earnings Jul 16). Reassess after.",
       "signal": "QUIET -- no signal today.",
-      "last_checked": "2026-12-22 08:46",
+      "last_checked": "2026-12-23 01:42",
       "current_price": 349.22,
       "price_change_pct": 2.88,
-      "vol_ratio_today": 0.81
+      "vol_ratio_today": 0.44
     }
   ],
-  "opportunities": [
-    {
-      "ticker": "PLTR",
-      "price": 207.04,
-      "52w_high": 212.94,
-      "dist_pct": 2.77,
-      "vol_ratio": 1.03,
-      "rs_delta": 0.1484,
-      "score": 44.6,
-      "stop": 175.98,
-      "call_ref": {
-        "expiry": "2027-03-19",
-        "dte": 87,
-        "strike": 185.0,
-        "mid": 35.8,
-        "cost": 3580.0,
-        "spread_pct": null,
-        "breakeven": 220.8
-      }
-    }
-  ],
+  "opportunities": [],
   "positions": [
     {
       "ticker": "PFE",
@@ -158,10 +138,10 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.152692 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 667.23,
-      "current_value": 101.88,
-      "pnl": 7.4,
-      "pnl_pct": 7.8
+      "last_price": NaN,
+      "current_value": NaN,
+      "pnl": NaN,
+      "pnl_pct": NaN
     },
     {
       "ticker": "V",
@@ -179,10 +159,10 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.235618 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 438.135,
-      "current_value": 103.23,
-      "pnl": 8.75,
-      "pnl_pct": 9.3
+      "last_price": NaN,
+      "current_value": NaN,
+      "pnl": NaN,
+      "pnl_pct": NaN
     },
     {
       "ticker": "PFE",
@@ -224,10 +204,10 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Reconciled 2026-12-04: position was in Robinhood but missing from data.json (bought ~2026-12-03). Disaster stop rejected: fractional qty 0.149660 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 1044.17,
-      "current_value": 156.27,
-      "pnl": -8.81,
-      "pnl_pct": -5.3
+      "last_price": NaN,
+      "current_value": NaN,
+      "pnl": NaN,
+      "pnl_pct": NaN
     },
     {
       "ticker": "EMR",
@@ -245,10 +225,10 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Reconciled 2026-12-04: position was in Robinhood but missing from data.json (bought ~2026-12-03). Disaster stop rejected: fractional qty 0.973406 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 161.475,
-      "current_value": 157.18,
-      "pnl": -7.9,
-      "pnl_pct": -4.8
+      "last_price": NaN,
+      "current_value": NaN,
+      "pnl": NaN,
+      "pnl_pct": NaN
     },
     {
       "ticker": "PLTR",
@@ -266,10 +246,10 @@
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop not possible: fractional qty 0.762456 < 1 share. Executor/backstop are the stop.",
-      "last_price": 204.49,
-      "current_value": 155.91,
-      "pnl": -4.0,
-      "pnl_pct": -2.5
+      "last_price": NaN,
+      "current_value": NaN,
+      "pnl": NaN,
+      "pnl_pct": NaN
     }
   ],
   "trade_history": [
@@ -566,7 +546,7 @@
         "total_pnl": -126.46
       }
     },
-    "last_computed": "2026-12-22T08:46:21"
+    "last_computed": "2026-12-23T01:42:59"
   },
   "circuit_breaker": {
     "active": false,
@@ -672,7 +652,7 @@
     "started": "2026-11-27",
     "open": null,
     "closed": [],
-    "last_entry_signal": "2026-12-21",
+    "last_entry_signal": "2026-12-22",
     "summary": {
       "trades": 0,
       "wins": 0,
