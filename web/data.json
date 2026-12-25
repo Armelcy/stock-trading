@@ -644,9 +644,13 @@
     {
       "timestamp": "2026-12-25T14:45:43Z",
       "message": "Executor 09:45 ET Dec 25: US market holiday (Christmas) - exits/entries skipped. RH reconciled: MA, V, COST, EMR, PLTR match data.json; no options."
+    },
+    {
+      "timestamp": "2026-12-25T20:34:27Z",
+      "message": "Backstop: 5 positions checked, 0 sold. Quotes stale (Dec 25 market holiday, last trade Dec 24). No disaster stops on MA, V, COST, EMR, PLTR (fractional, known)."
     }
   ],
-  "backstop_last_run": "2026-12-24T20:34:31Z",
+  "backstop_last_run": "2026-12-25T20:34:27Z",
   "paper_options": {
     "note": "PAPER ONLY - pretend trades, never placed. Executor must ignore.",
     "started": "2026-11-27",
