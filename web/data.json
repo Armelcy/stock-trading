@@ -650,7 +650,7 @@
       "message": "Backstop: 5 positions checked, 0 sold. Quotes stale (Dec 25 market holiday, last trade Dec 24). No disaster stops on MA, V, COST, EMR, PLTR (fractional, known)."
     }
   ],
-  "backstop_last_run": "2026-12-25T20:34:27Z",
+  "backstop_last_run": "2026-12-28T20:34:27Z",
   "paper_options": {
     "note": "PAPER ONLY - pretend trades, never placed. Executor must ignore.",
     "started": "2026-11-27",
