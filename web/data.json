@@ -644,9 +644,13 @@
     {
       "timestamp": "2026-12-30T14:46:05Z",
       "message": "Executor 09:45 ET: 5 positions checked, 0 exits (no trail/time trigger), no entries (briefing HOLD). No disaster stops possible (fractional)."
+    },
+    {
+      "ts": "2026-12-30T20:34:17Z",
+      "msg": "Backstop: MA, V, COST, EMR, PLTR have no disaster stop (fractional-only, known); software checks only. No exits triggered."
     }
   ],
-  "backstop_last_run": "2026-12-29T20:34:28Z",
+  "backstop_last_run": "2026-12-30T20:34:17Z",
   "paper_options": {
     "note": "PAPER ONLY - pretend trades, never placed. Executor must ignore.",
     "started": "2026-11-27",
