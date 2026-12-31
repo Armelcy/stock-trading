@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-31T09:18:49",
-  "last_run": "2026-12-30T14:46:05Z",
-  "last_run_summary": "Executor 09:45 ET: 5 positions checked, 0 exits (no trail/time trigger), no entries (briefing HOLD). No disaster stops possible (fractional).",
+  "last_updated": "2026-12-31T14:50:00",
+  "last_run": "2026-12-31T14:50:00Z",
+  "last_run_summary": "Executor 09:45 ET: 5 positions checked, 0 exits, no entries (5/5 slots full; signal_date 2026-12-30 fresh, PLTR held). No disaster stops possible (fractional).",
   "oil_price": 78.1,
   "oil_status": "warn",
   "briefing": {
@@ -150,39 +150,39 @@
       "entry_date": "2026-10-16",
       "peak_close": 685.49,
       "trail": 582.67,
-      "days_held": 50,
-      "last_close": 683.18,
+      "days_held": 51,
+      "last_close": 676.52,
       "status": "open",
       "order_id": "6ad22ad4-6cd0-40f6-a5bd-2f874ea1196e",
       "strategy": "shares_momentum_v4",
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.152692 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 676.52,
-      "current_value": 103.3,
-      "pnl": 8.82,
-      "pnl_pct": 9.3
+      "last_price": 672.205,
+      "current_value": 102.64,
+      "pnl": 8.16,
+      "pnl_pct": 8.6
     },
     {
       "ticker": "V",
       "quantity": 0.235618,
-      "entry_price": 401.7099,
+      "entry_price": 401.75,
       "entry_cost": 94.48,
       "entry_date": "2026-10-16",
       "peak_close": 447.41,
       "trail": 380.3,
-      "days_held": 50,
-      "last_close": 446.89,
+      "days_held": 51,
+      "last_close": 443.11,
       "status": "open",
       "order_id": "6ad22ad6-4782-40fd-8beb-b8271f0580c5",
       "strategy": "shares_momentum_v4",
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop rejected: fractional qty 0.235618 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 443.11,
-      "current_value": 104.4,
-      "pnl": 9.92,
-      "pnl_pct": 10.5
+      "last_price": 439.845,
+      "current_value": 103.64,
+      "pnl": 9.16,
+      "pnl_pct": 9.7
     },
     {
       "ticker": "PFE",
@@ -216,17 +216,17 @@
       "entry_date": "2026-12-04",
       "peak_close": 1103.03,
       "trail": 937.58,
-      "days_held": 18,
-      "last_close": 1056.83,
+      "days_held": 17,
+      "last_close": 1053.83,
       "status": "open",
       "order_id": null,
       "strategy": "shares_momentum_v4",
       "stop_order_id": null,
       "stop_price": null,
       "note": "Reconciled 2026-12-04: position was in Robinhood but missing from data.json (bought ~2026-12-03). Disaster stop rejected: fractional qty 0.149660 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 1053.83,
-      "current_value": 157.72,
-      "pnl": -7.36,
+      "last_price": 1053.125,
+      "current_value": 157.61,
+      "pnl": -7.47,
       "pnl_pct": -4.5
     },
     {
@@ -237,18 +237,18 @@
       "entry_date": "2026-12-04",
       "peak_close": 169.59,
       "trail": 144.15,
-      "days_held": 18,
-      "last_close": 164.95,
+      "days_held": 17,
+      "last_close": 162.81,
       "status": "open",
       "order_id": null,
       "strategy": "shares_momentum_v4",
       "stop_order_id": null,
       "stop_price": null,
       "note": "Reconciled 2026-12-04: position was in Robinhood but missing from data.json (bought ~2026-12-03). Disaster stop rejected: fractional qty 0.973406 < 1 share, GTC stop_market not supported. Executor/backstop are the stop.",
-      "last_price": 162.81,
-      "current_value": 158.48,
-      "pnl": -6.6,
-      "pnl_pct": -4.0
+      "last_price": 160.935,
+      "current_value": 156.66,
+      "pnl": -8.42,
+      "pnl_pct": -5.1
     },
     {
       "ticker": "PLTR",
@@ -256,20 +256,20 @@
       "entry_price": 209.73,
       "entry_cost": 159.91,
       "entry_date": "2026-12-21",
-      "peak_close": 209.73,
-      "trail": 178.27,
-      "days_held": 5,
-      "last_close": 208.53,
+      "peak_close": 212.92,
+      "trail": 180.98,
+      "days_held": 6,
+      "last_close": 212.92,
       "status": "open",
       "order_id": "6b293ba0-52c3-4059-9ebd-3e4e6ed2fdda",
       "strategy": "shares_momentum_v4",
       "stop_order_id": null,
       "stop_price": null,
       "note": "Disaster stop not possible: fractional qty 0.762456 < 1 share. Executor/backstop are the stop.",
-      "last_price": 212.92,
-      "current_value": 162.34,
-      "pnl": 2.43,
-      "pnl_pct": 1.5
+      "last_price": 212.6,
+      "current_value": 162.1,
+      "pnl": 2.19,
+      "pnl_pct": 1.4
     }
   ],
   "trade_history": [
@@ -419,7 +419,7 @@
   ],
   "portfolio": {
     "starting_balance": 1130.0,
-    "current_balance": 816.72,
+    "current_balance": 807.05,
     "committed": 679.03,
     "available": 124.44,
     "hwm": 837.67,
@@ -587,14 +587,6 @@
   "alerts": [
     {
       "timestamp": "2026-12-16T20:35:06Z",
-      "message": "Dead-man check: EMR has no disaster stop (fractional qty 0.973406 < 1 share). Backstop runs are the protection."
-    },
-    {
-      "timestamp": "2026-12-16T20:35:06Z",
-      "message": "SOLD PFE: 3.255493sh @ $25.5027. Trail hit: live $25.505 \u2264 $26.17. entry $29.4499, pnl -$11.46 (-12.1%). exit_order 6b22f5fa filled."
-    },
-    {
-      "timestamp": "2026-12-16T20:35:06Z",
       "message": "Backstop 15:34 ET: 5 positions checked (MA/V/PFE/COST/EMR), 1 sold (PFE). MA $641.99>$575.82, V $418.38>$373.76, PFE $25.505\u2264$26.17 \u2192 SOLD, COST $1014.42>$937.58, EMR $156.97>$144.15."
     },
     {
@@ -668,6 +660,10 @@
     {
       "ts": "2026-12-30T20:34:17Z",
       "msg": "Backstop: MA, V, COST, EMR, PLTR have no disaster stop (fractional-only, known); software checks only. No exits triggered."
+    },
+    {
+      "timestamp": "2026-12-31T14:50:00Z",
+      "message": "Executor 09:45 ET: 5 positions checked, 0 exits, no entries (5/5 slots full; signal_date 2026-12-30 fresh, PLTR held). No disaster stops possible (fractional)."
     }
   ],
   "backstop_last_run": "2026-12-30T20:34:17Z",
